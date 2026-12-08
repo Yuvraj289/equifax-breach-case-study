@@ -1,0 +1,9 @@
+{"ts":"2026-12-01T10:00:01Z","src_ip":"203.0.113.10","method":"GET","path":"/","content_type":"","status":200}
+{"ts":"2026-12-01T10:00:05Z","src_ip":"198.51.100.4","method":"POST","path":"/upload","content_type":"multipart/form-data; boundary=----WebKitFormBoundaryAbC123","status":200}
+{"ts":"2026-12-01T10:01:12Z","src_ip":"198.51.100.7","method":"POST","path":"/login","content_type":"application/x-www-form-urlencoded","status":302}
+{"ts":"2026-12-01T10:02:44Z","src_ip":"192.0.2.66","method":"POST","path":"/upload.action","content_type":"%{#_memberAccess}","status":403}
+{"ts":"2026-12-01T10:02:46Z","src_ip":"192.0.2.66","method":"POST","path":"/index.action","content_type":"${(#context.xwork.test)}","status":403}
+{"ts":"2026-12-01T10:03:10Z","src_ip":"203.0.113.22","method":"POST","path":"/api/orders","content_type":"application/json","status":201}
+{"ts":"2026-12-01T10:04:31Z","src_ip":"192.0.2.99","method":"POST","path":"/dispute","content_type":"multipart/form-data; java.lang.Runtime","status":500}
+{"ts":"2026-12-01T10:05:00Z","src_ip":"203.0.113.10","method":"GET","path":"/about","content_type":"","status":200}
+this line is not valid json and should be skipped
